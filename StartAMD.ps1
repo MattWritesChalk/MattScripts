@@ -1,3 +1,9 @@
+# AMD Adrenalin doesn't have a way to launch without a GUI, which I need for profiles to stay active.
+# I have Task Scheduler set to run this at logon with a 15-second delay.
+# In short: runs Adrenalin, waits for the main window, and closes it. 
+# Make sure you have the System Tray icon enabled in software, or it'll actually just quit.
+
+
 # Start AMD Adrenalin
 Start-Process "C:\Program Files\AMD\CNext\CNext\RadeonSoftware.exe"
 
